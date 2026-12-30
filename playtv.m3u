@@ -130,3 +130,19 @@ https://listen.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/a/a8/Powert%C3%BCrk_TV_logosu.png" group-title="Music",PowerTürk Akustik
 https://listen.powerapp.com.tr/powerturkakustik/abr/powerturkakustik/128/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_News_2022_%28Alt%29.svg/3840px-BBC_News_2022_%28Alt%29.svg.png" group-title="News-EN",BBC News (International / WW)
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_sd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/NBC_News_2013_logo.png/960px-NBC_News_2013_logo.png" group-title="News-EN",NBC News NOW
+https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RrQVoOg.png" group-title="News-EN",Euronews Bulgaria
+http://213.91.179.28:8000/play/a05e
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RrQVoOg.png" group-title="News-EN",Eurosports 1 Germany SD
+http://90.183.52.46:4000/play/a06v/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5xllfed.png" group-title="News-EN",Travel TV BG
+https://streamer103.neterra.tv/travel/live.m3u8
+
